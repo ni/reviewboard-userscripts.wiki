@@ -1,4 +1,4 @@
-```
+```js
 
           const rolesToUsers = {};
           for (const line of owners.innerText.split('\n').filter(l => l.match(/^\.niconfig/))) {
